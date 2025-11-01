@@ -1,0 +1,53 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dom</title>
+</head>
+<body>
+    <h1 id ="judul">hallo dunia</h1>
+    <p class="teks">paragraph pertama</p>
+    <button onclick>klik disini</button>
+    </body>
+    <script >
+        document.getElementById("judul").style.color ="blue" ;
+          document.querySelector(".judul").innerText ="met dtang" ;
+    </script>    
+
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dom</title>
+    <style>
+
+        .blue {
+            color: aqua;
+        }
+        .red {
+            color: brown;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="blue" id ="judul" >hallo dunia</h1>
+    <p class="teks">paragraph pertama</p>
+    <button onclick="ubahwarna()">klik disini ubah warna</button> 
+    <script >
+        function ubahwarna(){
+          
+            
+            // document.querySelector("#judul").style.color ="blue";
+            // document.getElementById("judul").classList.toggle("red");
+            document.querySelector("#judul").classList.toggle("red");
+        }
+    </script> 
+    </body>
+      
+
+</html>

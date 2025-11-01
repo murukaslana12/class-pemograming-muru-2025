@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>latihan html</title>
+    </head>
+    <body>
+        <h1>hitung diskon</h1>
+        <label for>harga barang</label> <br>
+        <input type="text" id="hargabarang" />
+        <br />
+        <label for>diskon</label> <br>
+        <input type="text" id="diskon" />
+        <br />
+        <button onclick="hitungdiskon()">hitung</button>
+        <!-- <h1 id="hasil">harga setelah diskon</h1> -->
+        <input type="text" id="hasil" readonly />
+        <br>
+
+    </body>
+    <script>
+    function hitungdiskon(){
+        
+   
+    let hargabarang =document.getElementById("hargabarang").value;
+    let diskon =document.getElementById("diskon").value;
+    let potongan = hargabarang * (diskon/100);
+    let hargadiskon = hargabarang-potongan;
+    document.getElementById("hasil").textContent ="harga setealh diskon : rp." + hargadiskon;
+    
+     }
+
+</script>
+</html>
